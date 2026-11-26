@@ -1,3 +1,8 @@
+[![make.fun badge](https://make.fun/badge/news-image-20261125.svg)](https://make.fun/bounty/news-image-20261125)
+[![rank badge](https://make.fun/badge/news-image-20261125/Gading123-alt/sum-up-25-nov-2026/rank.svg)](https://make.fun/bounty/news-image-20261125)
+[![reward badge](https://make.fun/badge/news-image-20261125/Gading123-alt/sum-up-25-nov-2026/reward.svg)](https://make.fun/bounty/news-image-20261125)
+[Sum up 25 November's world news in one image — make.fun bounty](https://make.fun/bounty/news-image-20261125)
+
 # Sum up 25 November 2026 world news in one image
 
 Entry for make.fun bounty "Sum up 25 November's world news in one image" ($100, 50 places paid).
